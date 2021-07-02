@@ -16,8 +16,10 @@ SlashSmart, a Splitwise clone, allows users to track expenses shared among frien
 - User can view and update an existing bill
 - User can delete an existing bill 
 ## 5. Transaction (2 days)
-- User can view all previous transactions between user and their friends.
-- User can view their consolidated total balance
+- Create 'All expenses' tab under which user can view all previous transactions between user and their friends
+- User can view their consolidated total balance (net owe or owed) on the side under 'All expenses' tab
+- Create 'Dashboard' tab under which user can view amount owe or owed between user and their friends
+- User can view their total balance, amount owe and amount owed under 'Dashboard'
 ## 6. Comments (2 days)
 - User can add comments to a bill
 - User can delete their own comments
@@ -25,4 +27,6 @@ SlashSmart, a Splitwise clone, allows users to track expenses shared among frien
 - User cannot delete other users' comments
 ## 7. Production README (0.5 days)
 
-
+## Bonus. Transaction Settle Up
+- Implement cash settlement so user can settle up outstanding balance (fully or partially) between friends
+- cash settlement will be captured under both 'Dashboard' tab and 'All expenses' tab
