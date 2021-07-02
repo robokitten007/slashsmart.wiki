@@ -4,20 +4,20 @@
     users: {
       1: {
         id: 1,
-        username: "bluebird",
+        name: "bluebird",
         email: "david_long@gmail.com",
       },
     
      18: {
         id: 18,
-        username: "waters",
+        name: "waters",
       },
 
     friendships: {
       10: {
         id: 1,
-        user_id: 1,
-        friend_id: 18,
+        userId: 1,
+        friendId: 18,
       },
 
     bills: {
@@ -26,21 +26,24 @@
         description: "dinner",
         category: "food",
         amount: 40,
-        author_id: 1,
-        partner_id: 18,
-        notes: 'tuesday night out'
+        amountPaid: 30, 
+        authorId: 1,
+        partnerId: 18,
+        notes: 'tuesday night out',
+        createdAt: "2021-06-10T15:13:50.170Z"
      },
 
     comments: {
             1: {
                 id:1,
-                autor_id: 1,
-                transaction_id: 1,
+                autorId: 1,
+                transactionId: 1,
                 body: 'will pay in a week',
-              }
+                createdAt: "2021-06-10T15:13:50.170Z"
+              },
       ui: {
-        loading: false,
-        modal: "signup" //
+ 
+        modal: "addexpense"
     },
     session: { currentUserId: 1},
     errors: {
