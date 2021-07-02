@@ -4,7 +4,8 @@ SlashSmart, a Splitwise clone, allows users to track expenses shared among frien
 ## 2. User Authentication(2 days)
 - User can sign up, log in, log out
 - User can use demo account to experience the full functionality of the application
-- User cannot use features without login
+- User can only sign up or sign in if not logged in
+- User cannot use any additional features without login
 ## 3. Friending (2 days)
 - After login user can view a list of all friends
 - User can add another user as friend via email
