@@ -1,33 +1,54 @@
 ### Organization for Frontend Components:
 - `Root`
   - `App`
-    - `navBar` component: displaying site icon and user name when logged in
-    - `LeftSideBar` component: persists when logged-in
-    - `RightSideBar` component: persists when logged-in
+    - `navBar`
+      - when not logged in: display website logo and links to signup and login
+      - when logged in: display website logo linking to `DashBoard`component and user icon linking to `logout`
+
+    - `LeftSideBar`: persists only when logged-in
+       - `DashBoard`, pointing to `/dashboard`
+       - `all expenses`, pointing to `/all`
+       - `FriendForm`
+       - `FriendIndex`
+         -  `FriendIndexItem`
+        
+    - `RightSideBar`: persists only when logged-in
+      - `BalanceShow`
+    - [Main]
 
 
-The following routes will be defined in `App`, rendering components below `navBar`:
-### if not logged in:
+The following routes will be defined in `App`, rendering components as `Main` in the above. 
+
+### when not logged in:
 - `/`
   - `Splash`
-    - `LoginHeader`
-    - `SignupPrompt`
 - `/signup`
     - `SessionForm`
 - `/login`
     - `SessionForm`
-### if logged in:
+
+### when logged in:
+
 - `/dashboard`
-    - `Dashboard` middle component, including link to `/friends/:id`
-    - `LeftSideBar` left component, including links to `/dashboard`,`/all`, and `friends/:id`
-    - `RightSideBar` right component
+   - `BillForm`
+   - `FriendIndex`
+   - `BalanceShow`
+     
 - `/all`
-    - `BillComponent`
+    - `BillForm`
     - `BillIndex`
       - `BillIndexItem`
+        - `CommentForm`
+          - `CommentIndex`
+          - `CommentIndexItem`
 
 - `/friends/:friend_id`
-    - `FriendComponent`
-    - `FriendIndex`
-      - `FriendIndexItems`
+    - `FriendDetails`
+    - `BillForm`
+    - `BillIndex`
+      - `BillIndexItem`
+        - `CommentForm`
+        - `CommentIndex`
+          - `CommentIndexItem`
+
 
